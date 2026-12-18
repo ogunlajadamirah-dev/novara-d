@@ -92,6 +92,6 @@ npm start
 3. Use Replit's "Always On" (or UptimeRobot pinging it) to keep the free tier alive.
 
 ## Notes
-- **Data persistence**: coins/XP/levels are stored in `data.json` in the same folder, so they survive restarts. If you deploy to Railway/Replit, make sure the filesystem isn't wiped on redeploy — if it is, this is the first thing to swap for a real database (ask me and I'll wire up Supabase or SQLite).
-- **Economy balance**: starting balance is 100 coins, daily reward is 100 coins — tune these numbers in `economy.js` if games feel too easy/hard to grind.
-- **Adding more trivia questions or hangman words**: just add entries to the `QUESTIONS` array in `trivia.js` or `WORDS` array in `hangman.js`.
+- Data persistence: Coins, XP and levels are stored in data.json, and warnings and applications are stored in their own JSON files. They survive restarts, but not a redeploy that wipes the filesystem, which can happen on Railway or Replit. A database such as SQLite or Supabase would fix that, and it's the next change I plan to make
+- Economy balance: starting balance is 100 coins, daily reward is 100 coins — tune these numbers in `economy.js` if games feel too easy/hard to grind.
+- Adding more trivia questions or hangman words: just add entries to the `QUESTIONS` array in `trivia.js` or `WORDS` array in `hangman.js`.
